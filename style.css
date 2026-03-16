@@ -3,6 +3,11 @@ body {
     margin-left: 60px;
     fo
 }
+.delius-regular {
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
 
 @font-face {
     .funnel-sans-<uniquifier> 
@@ -14,16 +19,11 @@ body {
 
 h1 {
     color: maroon;
-    
-    
-.jost-<uniquifier> {
-  font-family: "Jost", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+     font:
 }
 }
 h2 {
-
+   
+ 
     
 }
