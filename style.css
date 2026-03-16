@@ -1,7 +1,8 @@
 body {
     background-color: linen;
     margin-left: 60px;
-    fo
+    font-family: "Delius", cursive;
+
 }
 .delius-regular {
   font-family: "Delius", cursive;
@@ -15,15 +16,21 @@ body {
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-
+}
 
 h1 {
     color: maroon;
-     font:
+     
 }
-}
+
 h2 {
-   
- 
-    
+  color:brown;
+  font-family: "Jost", sans-serif;
+}
+li {
+  font-family: "Quicksand", sans-serif;
+}
+
+p {
+  font-family: "Quicksand", sans-serif;
 }
